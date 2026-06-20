@@ -1,0 +1,16 @@
+HISTORIAL DE ORDENES - CLIENTE ID: 29825
+Orden #67260 | Fecha: 01/03/2014 | Estado: Enviada | Total: 44393.2159
+Orden #61173 | Fecha: 30/11/2013 | Estado: Enviada | Total: 32800.2437
+Orden #55234 | Fecha: 30/08/2013 | Estado: Enviada | Total: 54244.2389
+Orden #51081 | Fecha: 30/05/2013 | Estado: Enviada | Total: 41328.4347
+Orden #49822 | Fecha: 28/02/2013 | Estado: Enviada | Total: 36282.6588
+Orden #48730 | Fecha: 30/11/2012 | Estado: Enviada | Total: 40510.6804
+Orden #47693 | Fecha: 30/08/2012 | Estado: Enviada | Total: 37295.9417
+Orden #46604 | Fecha: 30/05/2012 | Estado: Enviada | Total: 41824.8970
+Orden #45779 | Fecha: 29/02/2012 | Estado: Enviada | Total: 20304.9042
+Orden #45061 | Fecha: 01/12/2011 | Estado: Enviada | Total: 82490.9371
+Orden #44305 | Fecha: 31/08/2011 | Estado: Enviada | Total: 21262.6570
+Orden #43659 | Fecha: 31/05/2011 | Estado: Enviada | Total: 23153.2339
+
+Total gastado por el cliente: 475892.0433
+Orden con mayor importe: #45061 (82490.9371)

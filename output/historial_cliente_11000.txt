@@ -1,0 +1,7 @@
+HISTORIAL DE ORDENES - CLIENTE ID: 11000
+Orden #57418 | Fecha: 03/10/2013 | Estado: Enviada | Total: 2770.2682
+Orden #51522 | Fecha: 20/06/2013 | Estado: Enviada | Total: 2587.8769
+Orden #43793 | Fecha: 21/06/2011 | Estado: Enviada | Total: 3756.9890
+
+Total gastado por el cliente: 9115.1341
+Orden con mayor importe: #43793 (3756.9890)

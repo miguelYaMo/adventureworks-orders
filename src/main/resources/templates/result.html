@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado</title>
+    <link rel="stylesheet" th:href="@{/styles.css}">
+</head>
+<body>
+    <div class="container">
+        <h1>Historial de órdenes</h1>
+        <p th:if="${error}" th:text="${error}"></p>
+        <div th:if="${resultado != null}">
+            <p><strong>Cliente ID:</strong> <span th:text="${resultado.customerId}"></span></p>
+            <table th:if="${not #lists.isEmpty(resultado.orders)}">
+                <thead>
+                    <tr><th>ID Orden</th><th>Fecha</th><th>Estado</th><th>Total</th></tr>
+                </thead>
+                <tbody>
+                    <tr th:each="orden : ${resultado.orders}">
+                        <td th:text="${orden.salesOrderId}"></td>
+                        <td th:text="${#temporals.format(orden.orderDate, 'dd/MM/yyyy')}"></td>
+                        <td th:text="${orden.statusDescription}"></td>
+                        <td th:text="${orden.totalDue}"></td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="summary-box" th:if="${not #lists.isEmpty(resultado.orders)}">
+                <p>Total gastado: <strong th:text="${resultado.totalSpent}"></strong></p>
+                <p th:if="${resultado.maxOrder != null}">
+                    Orden mayor: #<span th:text="${resultado.maxOrder.salesOrderId}"></span>
+                    (<span th:text="${resultado.maxOrder.totalDue}"></span>)
+                </p>
+                <a th:href="@{/descargar/{id}(id=${resultado.customerId})}">
+                    Descargar historial (.txt)
+                </a>
+            </div>
+            <p th:if="${#lists.isEmpty(resultado.orders)}">No se encontraron órdenes para este cliente.</p>
+        </div>
+        <a th:href="@{/}">← Consultar otro cliente</a>
+    </div>
+</body>
+</html>

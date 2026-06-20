@@ -1,0 +1,7 @@
+HISTORIAL DE ORDENES - CLIENTE ID: 12000
+Orden #64296 | Fecha: 15/01/2014 | Estado: Enviada | Total: 2732.7092
+Orden #55961 | Fecha: 09/09/2013 | Estado: Enviada | Total: 2552.5169
+Orden #46249 | Fecha: 17/04/2012 | Estado: Enviada | Total: 3756.9890
+
+Total gastado por el cliente: 9042.2151
+Orden con mayor importe: #46249 (3756.9890)

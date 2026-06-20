@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Historial de órdenes</title>
+    <link rel="stylesheet" th:href="@{/styles.css}">
+</head>
+<body>
+<div class="container">
+    <h1>Historial de órdenes de un cliente</h1>
+    <form th:action="@{/historial}" method="post">
+        <label for="customerId">ID del cliente:</label>
+        <input type="number" id="customerId" name="customerId" required>
+        <button type="submit">Consultar</button>
+    </form>
+</div>
+</body>
+</html>
